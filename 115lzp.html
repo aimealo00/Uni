@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>【115學測新制懶人包】5分鐘看懂：你最大的「危機」與「轉機」 - 大學備審資料服務中心</title>
+    <meta name="description" content="115學測新制霧煞煞？4倍率篩選、英文五選一到底多可怕？一篇文幫你畫好重點，別讓你的高分，成為二階陪跑的犧牲品！">
+    <meta name="keywords" content="115學測 懶人包, 新制 懶人包, 4倍率 篩選, 英文五選一, 學習歷程, 升學新制, 大學申請">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- 基本重置與設定 --- */
+        :root {
+            --primary-color: #0D47A1; /* 專業藍 */
+            --secondary-color: #D32F2F; /* 警示紅 */
+            --accent-color: #FFC107; /* 亮點黃 */
+            --text-dark: #212121;
+            --text-light: #FAFAFA;
+            --bg-light: #F5F5F5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: #fff;
+        }
+
+        /* --- 通用元件 --- */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        h1, h2, h3, h4 {
+            line-height: 1.3;
+            margin-bottom: 15px;
+            font-weight: 900;
+        }
+
+        h1 { font-size: 2.5rem; color: var(--secondary-color); }
+        h2 { font-size: 2rem; color: var(--primary-color); }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        
+        /* --- CTA 按鈕 --- */
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--text-light);
+            padding: 12px 30px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: 2px solid var(--secondary-color);
+        }
+
+        .cta-button:hover {
+            background: #A02020;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button-secondary {
+            background: transparent;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .cta-button-secondary:hover {
+            background: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        /* --- Header / Navigation --- */
+        .main-header {
+            background: #fff;
+            padding: 15px 5%;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .main-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: none; /* 行動版隱藏 */
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+        
+        /* --- 文章頁面特定樣式 --- */
+        .article-container {
+            max-width: 800px; /* 最佳閱讀寬度 */
+        }
+        
+        .article-header h1 {
+            margin-bottom: 10px;
+        }
+        
+        .article-header .subtitle {
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: #555;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 20px;
+        }
+        
+        .article-content {
+            margin-top: 30px;
+        }
+        
+        .article-content blockquote {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            background: #E3F2FD;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 5px solid var(--primary-color);
+            margin: 30px 0;
+        }
+        
+        /* (!!NEW!!) 懶人包重點區塊樣式 */
+        .lazy-point {
+            background: var(--bg-light);
+            border: 1px solid #ddd;
+            border-left: 5px solid var(--secondary-color); /* 警示紅 */
+            border-radius: 8px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .lazy-point h3 {
+            color: var(--secondary-color);
+            font-size: 1.8rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* (!!NEW!!) 重點區塊的「迷思」 vs 「真相」 */
+        .lazy-point .myth,
+        .lazy-point .truth {
+            font-size: 1.1rem;
+            position: relative;
+            padding-left: 45px;
+            margin-bottom: 15px;
+        }
+
+        .lazy-point .myth::before {
+            content: '❌ 迷思';
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: 700;
+            color: #777;
+        }
+
+        .lazy-point .truth::before {
+            content: '🚨 真相';
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+        
+        /* (!!NEW!!) 轉機區塊樣式 */
+        .opportunity-point {
+            border-left: 5px solid var(--primary-color); /* 專業藍 */
+        }
+        
+        .opportunity-point h3 {
+            color: var(--primary-color);
+        }
+        
+        .opportunity-point .truth::before {
+            content: '💡 轉機';
+            color: var(--primary-color);
+        }
+
+        .cta-section {
+            background: var(--bg-light);
+            padding: 40px 20px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+        
+        /* --- Footer --- */
+        .main-footer {
+            background: var(--text-dark);
+            color: #aaa;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .main-footer p {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* --- RWD --- */
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo">大學備審資料服務中心</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#problem">新制衝擊</a></li>
+                <li><a href="index.html#solution">獨家對策</a></li>
+                <li><a href="index.html#cases">成功案例</a></li>
+                <li><a href="index.html#final-cta" class="cta-button cta-button-secondary">立即報名</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="article-page">
+            <div class="container article-container">
+                
+                <header class="article-header">
+                    <h1>【115學測新制懶人包】5分鐘看懂：你最大的「危機」與「轉機」</h1>
+                    <p class="subtitle">
+                        115學測新制霧煞煞？4倍率篩選、英文五選一到底多可怕？一篇文幫你畫好重點，別讓你的高分，成為二階陪跑的犧牲品！
+                    </p>
+                </header>
+
+                <article class="article-content">
+                    <p>給所有焦慮的家長、高三同學們：</p>
+                    <p>面對 115 學測新制，你是不是聽得一頭霧水？一下「4倍率」、一下「英文五選一」，網路上資訊爆炸，卻越看越慌？</p>
+                    <p>你不需要成為升學專家，但你**必須**看懂這場「遊戲規則」的改變。因為用舊思維準備，再高的分數都可能落榜！</p>
+                    <p>「大學備審資料服務中心」直接幫你畫好重點。5分鐘，搞懂新制下的 3 大「危機」與 1 大「轉機」。</t_p>
+
+                    <div class="lazy-point">
+                        <h3>危機 1：「4倍率篩選」陷阱</h3>
+                        <p class="myth">一階門檻降低，好像更容易進入台大、清大面試了？</p>
+                        <p class="truth">這是最大陷阱！門檻降低，代表二階面試「塞爆」。過去 30 人搶 10 個名額，現在是 40 人搶 10 個名額。<strong>有 3/4 的人注定陪跑！</strong>你的分數優勢，在這一刻被大幅稀釋。</p>
+                    </div>
+
+                    <div class="lazy-point">
+                        <h3>危機 2：「英文五選一」衝擊</h3>
+                        <p class="myth">不就多一個選項，猜題機率從 25% 降到 20%，沒差多少？</p>
+                        <p class="truth">這會拉開「頂尖」與「中上」的關鍵差距。它要求你不能只靠「刪去法」，必須真正「看懂」才能選對。英文鑑別度大幅提高，<strong>傳統「高分群」的界線將被重新洗牌。</strong></p>
+                    </div>
+
+                    <div class="lazy-point">
+                        <h3>危機 3：「滿級分落榜」常態化</h3>
+                        <p class="myth">只要我拚到滿級分，就一定穩上？</p>
+                        <p class="truth">當 40 個進二階的學生中，有 30 個都 58 級分以上，教授根本無法用分數分高下。<strong>決勝點 100% 轉移到「學習歷程」！</strong>每年 20+ 個滿級分落榜生，未來只會更多！</to_p>
+                    </div>
+
+                    <blockquote>
+                        分數，決定你能不能「擠進」二階；<br>
+                        歷程，決定你是不是「被刷掉」的那 3/4。
+                    </blockquote>
+
+                    <div class="lazy-point opportunity-point">
+                        <h3>💡 唯一的轉機：「學習歷程」翻轉賽局</h3>
+                        <p class="myth">要花大錢參加營隊、補才藝，把檔案塞滿？</p>
+                        <p class="truth">這正是教授最討厭的「罐頭履歷」。新制的轉機在於：<strong>教授更想看「真實的你」。</strong>你從「身邊資源」（家中務農、幫鄰居寫訴狀）挖掘的獨特故事，遠勝過 10 張營隊證書。</p>
+                        <p class="truth" style="padding-left: 45px;">這代表，<strong>「分數不突出」的學生，有了彎道超車的黃金機會！</strong>（前提是你必須「提早佈局」）。</p>
+                    </div>
+
+                    <p>看懂了嗎？這場升學戰役，早已不是單純的分數競賽，而是一場「個人化策略」的戰爭。</p>
+                    <p>你需要的，是專屬於你的「升學戰略地圖」。</p>
+                    
+                </article>
+
+                <section class="cta-section text-center">
+                    <h2>想看懂完整的「新制戰略地圖」嗎？</h2>
+                    <p>這篇只是摘要！我們為您準備了更詳盡的
+                        <strong>《115學測新制懶人包：完整破解版》</strong></p>
+                    
+                    <a href="https://lin.ee/VSov05V" target="_blank" class="cta-button">
+                        👉 點我加入LINE，免費索取
+                    </a>
+                    
+                    <p style="margin-top: 20px;">加入官方 LINE，不只拿懶人包，更能預約「15分鐘一對一履歷健檢」！</p>
+                    
+                    <a href="YOUR_REGISTRATION_LINK" target="_blank" class="cta-button cta-button-secondary">
+                        報名【新制破解說明會】
+                    </a>
+                </section>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 大學備審資料服務中心. All Rights Reserved.</p>
+            <p>聯繫我們：<a href="https://lin.ee/VSov05V" target="_blank">LINE 官方帳號: @991cpkzh</a> | (07) 365-6039</p>
+        </div>
+    </footer>
+
+</body>
+</html>
